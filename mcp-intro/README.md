@@ -20,3 +20,30 @@ the agent makes a mistake, it can cause less damage.
 
 **Example:** A student asks about Python decorators. The client sends a search
 request, and the server searches `topics.json`.
+
+## How to Run the Server
+
+Run these commands from the `mcp-intro` directory. FastMCP requires
+Python 3.10 or newer.
+
+1. Create a virtual environment:
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+2. Install the requirements:
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Start the server:
+
+```bash
+python server/learning_server.py
+```
+
+The server uses the `stdio` transport and waits for a client.
+Press `Ctrl+C` to stop it.
