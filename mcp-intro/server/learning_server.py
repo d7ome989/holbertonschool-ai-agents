@@ -39,5 +39,28 @@ def search_topics(query: str) -> list[dict]:
     return results
 
 
+@mcp.tool
+def get_topic_details(topic_id: str) -> dict:
+    """Return full information for a topic by its id.
+
+    Returns a dictionary with an "error" key if the id does not exist.
+    """
+    topic_id = topic_id.strip().lower()
+    for topic in load_topics():
+        if topic["id"] == topic_id:
+            return topic
+    return {"error": f"Topic not found: '{topic_id}'"}
+
+
+@mcp.resource("topics://catalog")
+def get_topic_catalog() -> str:
+    """Return the ids and titles of all available topics (read-only)."""
+    catalog = [
+        {"id": topic["id"], "title": topic["title"]}
+        for topic in load_topics()
+    ]
+    return json.dumps(catalog)
+
+
 if __name__ == "__main__":
-    mcp.run()
+    mcp.run(show_banner=False)
