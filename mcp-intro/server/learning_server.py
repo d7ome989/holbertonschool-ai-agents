@@ -2,7 +2,7 @@
 """Programming Learning MCP Server"""
 from fastmcp import FastMCP
 
-mcp = FastMCP("Programming Learn Server")
+mcp = FastMCP("Programming Learning Server")
 
 if __name__ == "__main__":
     mcp.run()

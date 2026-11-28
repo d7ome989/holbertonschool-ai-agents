@@ -1,0 +1,47 @@
+[
+    {
+        "id": "python-async",
+        "title": "Learn Python Async",
+        "summary": "Async is a way to run many tasks without waiting for each one.",
+        "prerequisites": ["Python", "Computer Basics"],
+        "key_concepts": ["How to use async and await", "How Python runs coroutines"],
+        "common_mistakes": ["Not using await to wait for the work to finish"],
+        "practice_idea": "Write a function that waits a random time and returns it."
+    },
+    {
+        "id": "python-decorators",
+        "title": "Python Decorators",
+        "summary": "A decorator adds behavior to a function without changing its code.",
+        "prerequisites": ["Functions", "Scope"],
+        "key_concepts": ["Higher-order functions", "Wrapper functions"],
+        "common_mistakes": ["Forgetting to return the wrapper function"],
+        "practice_idea": "Create a decorator that logs function calls."
+    },
+    {
+        "id": "sql-joins",
+        "title": "SQL Joins",
+        "summary": "A join combines rows from two or more tables using related columns.",
+        "prerequisites": ["SELECT queries", "Primary and foreign keys"],
+        "key_concepts": ["INNER JOIN", "LEFT JOIN"],
+        "common_mistakes": ["Forgetting the ON condition"],
+        "practice_idea": "List every book with the name of its author."
+    },
+    {
+        "id": "recursion",
+        "title": "Recursion",
+        "summary": "Recursion is when a function calls itself to solve a smaller problem.",
+        "prerequisites": ["Functions", "Conditions"],
+        "key_concepts": ["Base case", "Recursive case"],
+        "common_mistakes": ["Missing the base case"],
+        "practice_idea": "Write a recursive function that returns a factorial."
+    },
+    {
+        "id": "linked-lists",
+        "title": "Linked Lists",
+        "summary": "A linked list is a chain of nodes where each node points to the next.",
+        "prerequisites": ["Pointers", "Structs", "Dynamic memory"],
+        "key_concepts": ["Nodes", "Traversal"],
+        "common_mistakes": ["Losing the head pointer"],
+        "practice_idea": "Write a function that counts the nodes in a list."
+    }
+]
